@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keepin — находи своих людей</title>
+    <meta name="description" content="Telegram-бот для дружбы и деловых связей среди русскоязычных по всему миру. Свайп анкет, мэтчи, Random Coffee.">
+    <meta property="og:title" content="Keepin — находи своих людей">
+    <meta property="og:description" content="Дружба и деловые связи для русскоязычных по всему миру.">
+    <meta property="og:type" content="website">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f1a;
+            color: #e8e8e8;
+            line-height: 1.6;
+        }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .hero {
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            color: #a0a0b0;
+            margin-bottom: 32px;
+        }
+        .cta {
+            display: inline-block;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: transform 0.2s;
+        }
+        .cta:hover { transform: scale(1.05); }
+        .features {
+            padding: 40px 20px;
+        }
+        .feature {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 28px;
+            align-items: flex-start;
+        }
+        .feature-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+        .feature h3 {
+            font-size: 1.1rem;
+            margin-bottom: 4px;
+            color: #fff;
+        }
+        .feature p {
+            color: #888;
+            font-size: 0.95rem;
+        }
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #555;
+            font-size: 0.85rem;
+            border-top: 1px solid #1a1a2e;
+        }
+        .footer a { color: #6366f1; text-decoration: none; }
+        @media (max-width: 400px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <h1>Keepin</h1>
+            <p>Находи своих людей — дружба и деловые связи для русскоязычных по всему миру.</p>
+            <a href="https://t.me/keepint_bot?start=ref_landing" class="cta">Открыть в Telegram</a>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🔍</div>
+                <div>
+                    <h3>Свайп анкет</h3>
+                    <p>Смотри анкеты людей с общими интересами. Лайк — и если взаимно, мэтч!</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">⭐</div>
+                <div>
+                    <h3>Super Like</h3>
+                    <p>Выдели человека, который особенно интересен — 1 раз в день.</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">☕</div>
+                <div>
+                    <h3>Random Coffee</h3>
+                    <p>Раз в неделю — случайный мэтч для кофе или созвона. По городу или часовому поясу.</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">✅</div>
+                <div>
+                    <h3>Верификация</h3>
+                    <p>Видео-кружок с лицом — значок ✅ в профиле. Никаких фейков.</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📊</div>
+                <div>
+                    <h3>Умный матчинг</h3>
+                    <p>Теги, ключевые слова, близость города — алгоритм подбирает лучших мэтчей.</p>
+                </div>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔥</div>
+                <div>
+                    <h3>Streak и аналитика</h3>
+                    <p>Следи за серией дней, смотри свою статистику — лайки, мэтчи, конверсия.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Keepin © 2026 · <a href="https://t.me/keepintch">Telegram-канал</a> · <a href="https://t.me/keepint_bot?start=ref_landing">Открыть бота</a></p>
+        </div>
+    </div>
+</body>
+</html>
